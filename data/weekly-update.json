@@ -1,42 +1,26 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-09",
+  "publishedAt": "2026-11-23",
   "counts": {
-    "papers": 3,
+    "papers": 1,
     "projects": 0,
     "datasets": 0
   },
   "headline": {
-    "en": "Open stem corpus, low-cost spatial audio network, and neural plate reverb estimation",
-    "zh": "开放分轨数据集、低成本空间音频网络与神经板混响估计"
+    "en": "New paper on selective Ambisonics upscaling in time and frequency domains",
+    "zh": "Ambisonics选择性上混频新论文：时域与频域对比"
   },
   "summary": {
-    "en": "This week adds three papers: SPDMX, an openly licensed multitrack stem corpus rendered from public-domain symbolic scores, Ananas, a networked audio system for distributed spatial rendering on low-cost hardware, and two neural networks that estimate modal plate reverb parameters from impulse responses. No source projects were added.",
-    "zh": "本周新增三篇论文：基于公有领域乐谱渲染的开放多轨分轨数据集 SPDMX；面向低成本硬件的分布式空间音频网络系统 Ananas；以及从冲激响应估计板混响模态参数的两种神经网络。本周没有新增源码项目。"
+    "en": "This week adds one spatial-audio paper on selectively upscaling the strongest early reflections in First-Order Ambisonics to higher-order resolution, comparing time-domain and time-frequency selection with objective metrics and listening tests. No source projects were added, so the index gains a research reference rather than code.",
+    "zh": "本周新增一篇空间音频论文，研究只在第一阶 Ambisonics 中把最强的早期反射提升到高阶分辨率，并用客观指标和听音测试比较时域与时间-频率域的选择方式。本周没有新增源码项目，因此索引增加的是一项研究参考，而非可运行代码。"
   },
   "highlights": [
     {
       "type": "paper",
-      "id": "arxiv-2611-09140",
+      "id": "arxiv-2611-23089",
       "note": {
-        "en": "SPDMX provides 253,982 songs and 490,159 mono stems with paired MIDI and an open rendering pipeline, giving stem-separation and source-separation research a large openly licensed dataset.",
-        "zh": "SPDMX 提供 253,982 首歌曲和 490,159 条单声道分轨，配有对齐 MIDI 和开放渲染流程，为分轨与音源分离研究提供大规模开放许可数据。"
-      }
-    },
-    {
-      "type": "paper",
-      "id": "arxiv-2611-03077",
-      "note": {
-        "en": "Ananas offers protocols, control software, and microcontroller firmware for wave field synthesis and higher-order ambisonics on low-cost Faust-programmed boards synchronized via PTP.",
-        "zh": "Ananas 提供协议、控制软件与微控制器固件，可在经 PTP 同步的低成本 Faust 开发板上实现波场合成与高阶 Ambisonics。"
-      }
-    },
-    {
-      "type": "paper",
-      "id": "arxiv-2611-02083",
-      "note": {
-        "en": "Two count-density networks jointly estimate modal count and per-mode frequency, decay, and gain from plate-reverb impulse responses, outperforming classical baselines on the challenge set.",
-        "zh": "两种计数密度网络从板混响冲激响应中联合估计模态数量及各模态的频率、衰减与增益，在挑战赛测试集上优于经典基线。"
+        "en": "It targets only the strongest early reflections for upscaling instead of processing the whole FOA scene, and tests whether selecting them in the time domain or the time-frequency domain works better.",
+        "zh": "该方法只对最强的早期反射做上混频，而不是处理整个第一阶 Ambisonics 场景，并检验在时域还是时间-频率域挑选这些反射效果更好。"
       }
     }
   ]
