@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "projects": [
     {
       "id": "facebookresearch-2-5d-visual-sound",
@@ -4036,6 +4036,79 @@
         {
           "label": "source",
           "url": "https://github.com/AaronZ345/ISDrama"
+        }
+      ]
+    },
+    {
+      "id": "ai-in-transportation-lab-awesome-mcp",
+      "name": "IteraSong",
+      "description": {
+        "en": "Public implementation associated with IteraSong. IteraSong is an interactive web DAW where an LLM maps natural-language instructions to a hierarchical action space of editing primitives over a persistent multi-track symbolic project, supporting iterative generate-audition-edit-refine with undo/redo.",
+        "zh": "与 IteraSong 关联的公开实现。IteraSong 是一个交互式网页 DAW，利用大语言模型将自然语言指令映射为分层编辑动作空间，在持久的多轨符号化项目中支持生成-试听-编辑-精修的迭代流程并可撤销/重做。"
+      },
+      "areas": [
+        "production-program"
+      ],
+      "taxonomy": {
+        "tasks": [
+          "production-program",
+          "daw-interaction",
+          "agentic-production"
+        ],
+        "effects": [],
+        "reviewStatus": "reviewed",
+        "evidence": [
+          "https://github.com/AI-in-Transportation-Lab/awesome-mcp/blob/main/README.md"
+        ]
+      },
+      "license": {
+        "en": "MIT License",
+        "zh": "MIT License",
+        "status": "identified",
+        "spdx": "MIT",
+        "evidenceUrl": "https://github.com/AI-in-Transportation-Lab/awesome-mcp/blob/main/LICENSE"
+      },
+      "availability": {
+        "source": {
+          "status": "linked",
+          "evidence": [
+            "https://github.com/AI-in-Transportation-Lab/awesome-mcp"
+          ]
+        },
+        "checkpoint": {
+          "status": "linked",
+          "evidence": [
+            "https://huggingface.co/learn/mcp-course"
+          ]
+        },
+        "inference": {
+          "status": "not-reviewed",
+          "evidence": []
+        },
+        "training": {
+          "status": "not-reviewed",
+          "evidence": []
+        },
+        "dataset": {
+          "status": "not-reviewed",
+          "evidence": []
+        }
+      },
+      "relations": {
+        "paperIds": [
+          "arxiv-2611-29225"
+        ],
+        "reviewStatus": "exact-link-match"
+      },
+      "lastVerified": "2026-11-30",
+      "links": [
+        {
+          "label": "source",
+          "url": "https://github.com/AI-in-Transportation-Lab/awesome-mcp"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/learn/mcp-course"
         }
       ]
     },

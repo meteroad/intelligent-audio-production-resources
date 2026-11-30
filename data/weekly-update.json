@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-23",
+  "publishedAt": "2026-11-30",
   "counts": {
     "papers": 1,
-    "projects": 0,
+    "projects": 1,
     "datasets": 0
   },
   "headline": {
-    "en": "New paper on selective Ambisonics upscaling in time and frequency domains",
-    "zh": "Ambisonics选择性上混频新论文：时域与频域对比"
+    "en": "IteraSong leads this week's addition",
+    "zh": "本周新增：IteraSong"
   },
   "summary": {
-    "en": "This week adds one spatial-audio paper on selectively upscaling the strongest early reflections in First-Order Ambisonics to higher-order resolution, comparing time-domain and time-frequency selection with objective metrics and listening tests. No source projects were added, so the index gains a research reference rather than code.",
-    "zh": "本周新增一篇空间音频论文，研究只在第一阶 Ambisonics 中把最强的早期反射提升到高阶分辨率，并用客观指标和听音测试比较时域与时间-频率域的选择方式。本周没有新增源码项目，因此索引增加的是一项研究参考，而非可运行代码。"
+    "en": "This week's automated review adds 1 paper and 1 linked source project. Open the highlighted entries for paper links, summaries, topics, and resource status.",
+    "zh": "本周自动检索与审核新增 1 篇论文，并关联 1 个开源项目。可打开下方精选条目查看论文链接、摘要、分类与开源资源状态。"
   },
   "highlights": [
     {
       "type": "paper",
-      "id": "arxiv-2611-23089",
+      "id": "arxiv-2611-29225",
       "note": {
-        "en": "It targets only the strongest early reflections for upscaling instead of processing the whole FOA scene, and tests whether selecting them in the time domain or the time-frequency domain works better.",
-        "zh": "该方法只对最强的早期反射做上混频，而不是处理整个第一阶 Ambisonics 场景，并检验在时域还是时间-频率域挑选这些反射效果更好。"
+        "en": "IteraSong is an interactive web DAW where an LLM maps natural-language instructions to a hierarchical action space of editing primitives over a persistent multi-track symbolic project, supporting iterative generate-audition-edit-refine with undo/redo.",
+        "zh": "IteraSong 是一个交互式网页 DAW，利用大语言模型将自然语言指令映射为分层编辑动作空间，在持久的多轨符号化项目中支持生成-试听-编辑-精修的迭代流程并可撤销/重做。"
       }
     }
   ]
