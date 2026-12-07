@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "projects": [
     {
       "id": "facebookresearch-2-5d-visual-sound",
@@ -5257,6 +5257,119 @@
         {
           "label": "source",
           "url": "https://github.com/merlresearch/neural-IIR-field"
+        }
+      ]
+    },
+    {
+      "id": "likeacloud7-awesome-frontier-ai-papers",
+      "name": "OBR Perceptual Tuning",
+      "description": {
+        "en": "Public implementation associated with OBR Perceptual Tuning. The paper evaluates and iteratively tunes the Open Binaural Renderer for 7.1.4 channel-based spatial audio using a three-stage listening study and an entropy/interaural-coherence objective framework.",
+        "zh": "与 OBR Perceptual Tuning 关联的公开实现。该文基于三阶段听音实验和熵/双耳相干性客观框架，评估并迭代调优用于7.1.4声道空间音频的Open Binaural Renderer。"
+      },
+      "areas": [
+        "spatial-audio",
+        "evaluation"
+      ],
+      "taxonomy": {
+        "tasks": [],
+        "effects": [],
+        "reviewStatus": "not-reviewed",
+        "evidence": []
+      },
+      "license": {
+        "en": "MIT License",
+        "zh": "MIT License",
+        "status": "identified",
+        "spdx": "MIT",
+        "evidenceUrl": "https://github.com/LikeACloud7/awesome-frontier-ai-papers/blob/main/LICENSE"
+      },
+      "availability": {
+        "source": {
+          "status": "linked",
+          "evidence": [
+            "https://github.com/LikeACloud7/awesome-frontier-ai-papers"
+          ]
+        },
+        "checkpoint": {
+          "status": "linked",
+          "evidence": [
+            "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+            "https://huggingface.co/papers/2603.15031",
+            "https://huggingface.co/papers/2606.13392",
+            "https://huggingface.co/papers/2606.13473",
+            "https://huggingface.co/papers/2607.24653",
+            "https://huggingface.co/papers/2607.24904",
+            "https://huggingface.co/papers/2607.24957",
+            "https://huggingface.co/papers/2610.21459",
+            "https://huggingface.co/papers/2611.17194",
+            "https://huggingface.co/xai-org/grok-2"
+          ]
+        },
+        "inference": {
+          "status": "not-reviewed",
+          "evidence": []
+        },
+        "training": {
+          "status": "not-reviewed",
+          "evidence": []
+        },
+        "dataset": {
+          "status": "not-reviewed",
+          "evidence": []
+        }
+      },
+      "relations": {
+        "paperIds": [
+          "arxiv-2612-06005"
+        ],
+        "reviewStatus": "exact-link-match"
+      },
+      "lastVerified": "2026-12-07",
+      "links": [
+        {
+          "label": "source",
+          "url": "https://github.com/LikeACloud7/awesome-frontier-ai-papers"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/papers/2603.15031"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/papers/2606.13392"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/papers/2606.13473"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/papers/2607.24653"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/papers/2607.24904"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/papers/2607.24957"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/papers/2610.21459"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/papers/2611.17194"
+        },
+        {
+          "label": "checkpoint",
+          "url": "https://huggingface.co/xai-org/grok-2"
         }
       ]
     },
