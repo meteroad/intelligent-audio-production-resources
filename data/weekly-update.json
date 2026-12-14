@@ -1,42 +1,34 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-07",
+  "publishedAt": "2026-12-14",
   "counts": {
-    "papers": 3,
-    "projects": 1,
+    "papers": 2,
+    "projects": 0,
     "datasets": 0
   },
   "headline": {
-    "en": "Three audio papers join the index, covering FX chains, binaural rendering and spatial-audio benchmarks",
-    "zh": "本周新增三篇论文：音效链配准、双耳渲染与空间音频基准"
+    "en": "This week adds 2 new papers to the index",
+    "zh": "本周资源库新增 2 篇论文"
   },
   "summary": {
-    "en": "This week adds three papers: a method for registering audio effect chains without query-time optimization, a listening-based tuning study of the Open Binaural Renderer, and V2SA-Bench, a source-aware benchmark for video-to-spatial audio. Together they give researchers evaluation tools and practical tuning references for spatial and effect-based audio systems.",
-    "zh": "本周新增三篇论文：一种无需查询时优化的音效链配准方法、一项基于听音实验的 Open Binaural Renderer 调优研究，以及面向视频转空间音频的源感知基准 V2SA-Bench。它们为空间音频和音效处理的研究与评估提供了可参考的方法和工具。"
+    "en": "This week's automated review adds 2 papers. Open the highlighted entries for paper links, summaries, topics, and resource status.",
+    "zh": "本周自动检索与审核新增 2 篇论文。可打开下方精选条目查看论文链接、摘要、分类与开源资源状态。"
   },
   "highlights": [
     {
       "type": "paper",
-      "id": "arxiv-2612-07092",
+      "id": "arxiv-2612-09442",
       "note": {
-        "en": "It learns a lightweight head that maps effect representations to executable effect-chain candidates, which a frozen encoder then renders and verifies, avoiding query-time optimization or renderer gradients.",
-        "zh": "用轻量模块把效果表示映射为可执行的效果链候选，再由冻结编码器渲染验证，无需在查询时优化或对渲染器求梯度。"
+        "en": "Mnemotif implements theme-centric cognitive augmentation in REAPER, organizing thematic memory and musical expectation evidence to support agentic revision of lead-melody candidates in DAWs.",
+        "zh": "Mnemotif 在 REAPER 中实现以主题为中心的认知增强，组织主题记忆和音乐预期证据，以支持 DAW 中智能体对主旋律候选的修改。"
       }
     },
     {
       "type": "paper",
-      "id": "arxiv-2612-06005",
+      "id": "arxiv-2612-08116",
       "note": {
-        "en": "It tunes the Open Binaural Renderer for 7.1.4 spatial audio through a three-stage listening study and an entropy/interaural-coherence objective, producing refined filter profiles.",
-        "zh": "通过三阶段听音实验和熵/双耳相干性客观指标调优用于 7.1.4 空间音频的 Open Binaural Renderer，并给出改进后的滤波器配置。"
-      }
-    },
-    {
-      "type": "paper",
-      "id": "arxiv-2611-40630",
-      "note": {
-        "en": "V2SA-Bench offers a human-annotated set of 1,274 videos with 12 reference-free metrics, validated against human judgment and applied to 13 baselines across stereo, binaural and ambisonic outputs.",
-        "zh": "V2SA-Bench 提供 1,274 段人工标注视频和 12 项无参考指标，经人类判断验证，并在 13 个基线上评测立体声、双耳和 Ambisonics 输出。"
+        "en": "SplatSound automatically converts a single video into synchronized audio-visual scenes with binaural audio of moving sound sources by using reconstructed Gaussian splats as acoustic geometry.",
+        "zh": "SplatSound 利用重建的高斯泼溅作为声学几何，将单个视频自动转换为带有移动声源双耳音频的同步视听场景。"
       }
     }
   ]
