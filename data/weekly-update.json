@@ -1,34 +1,26 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-14",
+  "publishedAt": "2026-12-21",
   "counts": {
-    "papers": 2,
+    "papers": 1,
     "projects": 0,
     "datasets": 0
   },
   "headline": {
-    "en": "This week adds 2 new papers to the index",
-    "zh": "本周资源库新增 2 篇论文"
+    "en": "Blind audio effects estimated with parameter-domain flow matching",
+    "zh": "参数域流匹配实现盲音频效果估计"
   },
   "summary": {
-    "en": "This week's automated review adds 2 papers. Open the highlighted entries for paper links, summaries, topics, and resource status.",
-    "zh": "本周自动检索与审核新增 2 篇论文。可打开下方精选条目查看论文链接、摘要、分类与开源资源状态。"
+    "en": "This week adds one paper on recovering an ordered chain of audio effects from a target signal. It is useful for researchers working on automatic effect-chain reconstruction.",
+    "zh": "本周新增一篇论文，关注从目标音频中恢复有序效果链，适合自动效果链重建方向的研究者参考。"
   },
   "highlights": [
     {
       "type": "paper",
-      "id": "arxiv-2612-09442",
+      "id": "arxiv-2612-27650",
       "note": {
-        "en": "Mnemotif implements theme-centric cognitive augmentation in REAPER, organizing thematic memory and musical expectation evidence to support agentic revision of lead-melody candidates in DAWs.",
-        "zh": "Mnemotif 在 REAPER 中实现以主题为中心的认知增强，组织主题记忆和音乐预期证据，以支持 DAW 中智能体对主旋律候选的修改。"
-      }
-    },
-    {
-      "type": "paper",
-      "id": "arxiv-2612-08116",
-      "note": {
-        "en": "SplatSound automatically converts a single video into synchronized audio-visual scenes with binaural audio of moving sound sources by using reconstructed Gaussian splats as acoustic geometry.",
-        "zh": "SplatSound 利用重建的高斯泼溅作为声学几何，将单个视频自动转换为带有移动声源双耳音频的同步视听场景。"
+        "en": "It uses a permutation-equivariant parameter-domain flow-matching model to estimate ordered effect chains and evaluates them with reconstruction metrics and a listening test against regression and optimization baselines.",
+        "zh": "论文用置换等变的参数域流匹配模型估计有序效果链，并通过重建指标和听音测试与回归及优化基线进行比较。"
       }
     }
   ]
